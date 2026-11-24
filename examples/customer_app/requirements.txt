@@ -1,0 +1,3 @@
+aws-cdk-lib>=2.273.0,<3.0.0
+constructs>=10.5.0,<11.0.0
+nsm-amr-protection @ git+https://github.com/aws-samples/sample-nsm-amr-protection.git@v1.0.0

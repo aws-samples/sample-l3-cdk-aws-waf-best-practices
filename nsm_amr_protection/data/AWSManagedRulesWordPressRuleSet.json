@@ -1,0 +1,75 @@
+{
+  "name": "AWSManagedRulesWordPressRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_1.3",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:wordpress-app:WordPressExploitableCommands_QUERYSTRING",
+            "awswaf:managed:aws:wordpress-app:WordPressExploitablePaths_URIPATH"
+          ],
+          "label_namespace": "awswaf:managed:aws:wordpress-app:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:wordpress-app:WordPressExploitableCommands_QUERYSTRING",
+            "awswaf:managed:aws:wordpress-app:WordPressExploitablePaths_URIPATH"
+          ],
+          "label_namespace": "awswaf:managed:aws:wordpress-app:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_1.3",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:wordpress-app:WordPressExploitableCommands_QUERYSTRING",
+            "awswaf:managed:aws:wordpress-app:WordPressExploitablePaths_URIPATH"
+          ],
+          "label_namespace": "awswaf:managed:aws:wordpress-app:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "WordPressExploitableCommands_QUERYSTRING",
+            "WordPressExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:wordpress-app:WordPressExploitableCommands_QUERYSTRING",
+            "awswaf:managed:aws:wordpress-app:WordPressExploitablePaths_URIPATH"
+          ],
+          "label_namespace": "awswaf:managed:aws:wordpress-app:"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "name": "AWSManagedRulesPHPRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_2.5",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_QUERYARGUMENTS",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_QUERYARGUMENTS",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_BODY",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPUploadProgressSerializedObject_BODY",
+            "PHPFPMSmuggling_BODY",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPFPMSmuggling_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath",
+            "awswaf:managed:aws:php-app:PHPUploadProgressSerializedObject_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_2.5",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_QUERYARGUMENTS",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_QUERYARGUMENTS",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_BODY",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "PHP2Shell_BODY",
+            "PHP2Shell_BODY_Extended",
+            "PHPUploadProgressSerializedObject_BODY",
+            "PHPFPMSmuggling_BODY",
+            "PHPHighRiskMethodsVariables_HEADER",
+            "PHPHighRiskMethodsVariables_QUERYSTRING",
+            "PHPHighRiskMethodsVariables_BODY",
+            "PHPHighRiskMethodsVariables_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:php-app:PHP2Shell_Body",
+            "awswaf:managed:aws:php-app:PHP2Shell_Body_Extended",
+            "awswaf:managed:aws:php-app:PHPFPMSmuggling_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Body",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_Header",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_QueryString",
+            "awswaf:managed:aws:php-app:PHPHighRiskMethodsVariables_URIPath",
+            "awswaf:managed:aws:php-app:PHPUploadProgressSerializedObject_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:php-app:"
+        }
+      }
+    }
+  }
+}

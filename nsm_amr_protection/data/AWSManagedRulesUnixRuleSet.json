@@ -1,0 +1,201 @@
+{
+  "name": "AWSManagedRulesUnixRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_3.3",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_BODY",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.0": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.2": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.3": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_3.3",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_BODY",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYARGUMENTS",
+            "UNIXShellCommandsVariables_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.0": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.1": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.2": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        },
+        "Version_3.3": {
+          "rule_names": [
+            "UNIXShellCommandsVariables_QUERYSTRING",
+            "UNIXShellCommandsVariables_BODY",
+            "UNIXShellCommandsVariables_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Body",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_Header",
+            "awswaf:managed:aws:posix-os:UNIXShellCommandsVariables_QueryString"
+          ],
+          "label_namespace": "awswaf:managed:aws:posix-os:"
+        }
+      }
+    }
+  }
+}

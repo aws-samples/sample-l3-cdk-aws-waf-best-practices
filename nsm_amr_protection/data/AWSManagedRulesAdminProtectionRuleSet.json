@@ -1,0 +1,47 @@
+{
+  "name": "AWSManagedRulesAdminProtectionRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_1.1",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "AdminProtection_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "AdminProtection_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:admin-protection:AdminProtection_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:admin-protection:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_1.1",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "AdminProtection_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "AdminProtection_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:admin-protection:AdminProtection_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:admin-protection:"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,343 @@
+{
+  "name": "AWSManagedRulesWindowsRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_2.4",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "PowerShellCommands_Set1_QUERYARGUMENTS",
+            "PowerShellCommands_Set2_QUERYARGUMENTS",
+            "PowerShellCommands_Set1_BODY",
+            "PowerShellCommands_Set2_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "PowerShellCommands_Set1_QUERYARGUMENTS",
+            "PowerShellCommands_Set2_QUERYARGUMENTS",
+            "PowerShellCommands_Set1_BODY",
+            "PowerShellCommands_Set2_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set1_BODY",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set1_QUERYARGUMENTS",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set2_BODY",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set2_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYSTRING",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryString",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_2.4",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "PowerShellCommands_Set1_QUERYARGUMENTS",
+            "PowerShellCommands_Set2_QUERYARGUMENTS",
+            "PowerShellCommands_Set1_BODY",
+            "PowerShellCommands_Set2_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "PowerShellCommands_Set1_QUERYARGUMENTS",
+            "PowerShellCommands_Set2_QUERYARGUMENTS",
+            "PowerShellCommands_Set1_BODY",
+            "PowerShellCommands_Set2_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set1_BODY",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set1_QUERYARGUMENTS",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set2_BODY",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Set2_QUERYARGUMENTS"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "WindowsShellCommands_COOKIE",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYSTRING",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryString",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "WindowsShellCommands_HEADER",
+            "WindowsShellCommands_QUERYARGUMENTS",
+            "WindowsShellCommands_BODY",
+            "WindowsShellCommands_URIPATH",
+            "PowerShellCommands_COOKIE",
+            "PowerShellCommands_QUERYARGUMENTS",
+            "PowerShellCommands_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Body",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_Cookie",
+            "awswaf:managed:aws:windows-os:PowerShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Body",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_Header",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_QueryArguments",
+            "awswaf:managed:aws:windows-os:WindowsShellCommands_UriPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:windows-os:"
+        }
+      }
+    }
+  }
+}

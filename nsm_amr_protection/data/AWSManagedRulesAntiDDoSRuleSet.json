@@ -1,0 +1,81 @@
+{
+  "name": "AWSManagedRulesAntiDDoSRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_1.0",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "ChallengeAllDuringEvent",
+            "ChallengeDDoSRequests",
+            "DDoSRequests"
+          ],
+          "labels": [
+            "awswaf:managed:aws:anti-ddos:ChallengeAllDuringEvent",
+            "awswaf:managed:aws:anti-ddos:ChallengeDDoSRequests",
+            "awswaf:managed:aws:anti-ddos:DDoSRequests",
+            "awswaf:managed:aws:anti-ddos:challengeable-request",
+            "awswaf:managed:aws:anti-ddos:ddos-request",
+            "awswaf:managed:aws:anti-ddos:event-detected",
+            "awswaf:managed:aws:anti-ddos:high-suspicion-ddos-request",
+            "awswaf:managed:aws:anti-ddos:low-suspicion-ddos-request",
+            "awswaf:managed:aws:anti-ddos:medium-suspicion-ddos-request",
+            "awswaf:managed:captcha:absent",
+            "awswaf:managed:captcha:accepted",
+            "awswaf:managed:captcha:rejected",
+            "awswaf:managed:captcha:rejected:domain_mismatch",
+            "awswaf:managed:captcha:rejected:expired",
+            "awswaf:managed:captcha:rejected:invalid",
+            "awswaf:managed:captcha:rejected:not_solved",
+            "awswaf:managed:token:absent",
+            "awswaf:managed:token:accepted",
+            "awswaf:managed:token:rejected",
+            "awswaf:managed:token:rejected:domain_mismatch",
+            "awswaf:managed:token:rejected:expired",
+            "awswaf:managed:token:rejected:invalid",
+            "awswaf:managed:token:rejected:not_solved"
+          ],
+          "label_namespace": "awswaf:managed:aws:anti-ddos:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_1.0",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "ChallengeAllDuringEvent",
+            "ChallengeDDoSRequests",
+            "DDoSRequests"
+          ],
+          "labels": [
+            "awswaf:managed:aws:anti-ddos:ChallengeAllDuringEvent",
+            "awswaf:managed:aws:anti-ddos:ChallengeDDoSRequests",
+            "awswaf:managed:aws:anti-ddos:DDoSRequests",
+            "awswaf:managed:aws:anti-ddos:challengeable-request",
+            "awswaf:managed:aws:anti-ddos:ddos-request",
+            "awswaf:managed:aws:anti-ddos:event-detected",
+            "awswaf:managed:aws:anti-ddos:high-suspicion-ddos-request",
+            "awswaf:managed:aws:anti-ddos:low-suspicion-ddos-request",
+            "awswaf:managed:aws:anti-ddos:medium-suspicion-ddos-request",
+            "awswaf:managed:captcha:absent",
+            "awswaf:managed:captcha:accepted",
+            "awswaf:managed:captcha:rejected",
+            "awswaf:managed:captcha:rejected:domain_mismatch",
+            "awswaf:managed:captcha:rejected:expired",
+            "awswaf:managed:captcha:rejected:invalid",
+            "awswaf:managed:captcha:rejected:not_solved",
+            "awswaf:managed:token:absent",
+            "awswaf:managed:token:accepted",
+            "awswaf:managed:token:rejected",
+            "awswaf:managed:token:rejected:domain_mismatch",
+            "awswaf:managed:token:rejected:expired",
+            "awswaf:managed:token:rejected:invalid",
+            "awswaf:managed:token:rejected:not_solved"
+          ],
+          "label_namespace": "awswaf:managed:aws:anti-ddos:"
+        }
+      }
+    }
+  }
+}

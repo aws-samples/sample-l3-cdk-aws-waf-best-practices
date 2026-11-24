@@ -1,0 +1,50 @@
+name: Refresh AMR data
+
+# Daily: fetch every AWS managed rule group's versions, rules and labels from
+# WAFv2 and open (or update) a pull request if the bundled data changed.
+# Never pushes to main.
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  id-token: write       # OIDC to AWS
+  contents: write       # push the refresh branch
+  pull-requests: write  # open the PR
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    if: vars.AMR_FETCH_ROLE_ARN != ''
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.AMR_FETCH_ROLE_ARN }}
+          aws-region: us-east-1
+
+      - name: Fetch AMR data
+        run: |
+          pip install -e ".[fetch]"
+          python -m nsm_amr_protection.fetch_amr_data --all
+
+      - name: Open or update pull request
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: automation/refresh-amr-data
+          commit-message: "chore: refresh AWS managed rule data"
+          title: "chore: refresh AWS managed rule data"
+          body: |
+            Automated refresh of `nsm_amr_protection/data/` from WAFv2
+            (`python -m nsm_amr_protection.fetch_amr_data --all`).
+
+            Review the diff for new or removed AMR versions and labels. After
+            merging, tag a new MINOR release so consumers can update.
+          add-paths: nsm_amr_protection/data/
+          delete-branch: true

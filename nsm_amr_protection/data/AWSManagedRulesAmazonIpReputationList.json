@@ -1,0 +1,41 @@
+{
+  "name": "AWSManagedRulesAmazonIpReputationList",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": null,
+      "versions": {
+        "_unversioned": {
+          "rule_names": [
+            "AWSManagedIPReputationList",
+            "AWSManagedReconnaissanceList",
+            "AWSManagedIPDDoSList"
+          ],
+          "labels": [
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedIPDDoSList",
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedIPReputationList",
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedReconnaissanceList"
+          ],
+          "label_namespace": "awswaf:managed:aws:amazon-ip-list:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": null,
+      "versions": {
+        "_unversioned": {
+          "rule_names": [
+            "AWSManagedIPReputationList",
+            "AWSManagedReconnaissanceList",
+            "AWSManagedIPDDoSList"
+          ],
+          "labels": [
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedIPDDoSList",
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedIPReputationList",
+            "awswaf:managed:aws:amazon-ip-list:AWSManagedReconnaissanceList"
+          ],
+          "label_namespace": "awswaf:managed:aws:amazon-ip-list:"
+        }
+      }
+    }
+  }
+}

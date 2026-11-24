@@ -1,0 +1,1343 @@
+{
+  "name": "AWSManagedRulesKnownBadInputsRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_1.26",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:BadAuthToken_Cookie_Authorization",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.12": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY_RC_COUNT",
+            "JavaDeserializationRCE_URI_RC_COUNT",
+            "JavaDeserializationRCE_HEADER_RC_COUNT",
+            "JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URI_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.13": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY_RC_COUNT",
+            "JavaDeserializationRCE_URI_RC_COUNT",
+            "JavaDeserializationRCE_HEADER_RC_COUNT",
+            "JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URI_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.14": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPATH",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.15": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.16": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.17": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.18": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.19": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.2": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:BadAuthToken_Cookie_Authorization",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.20": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.21": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.22": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.24": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.25": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.26": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.27": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.28": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2",
+            "Java4Shell_HEADER",
+            "Java4Shell_QUERYARGUMENTS",
+            "Java4Shell_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Body",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_QueryArguments",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.29": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2",
+            "Java4Shell_AUTHORIZATION_HEADER",
+            "Java4Shell_QUERYARGUMENTS",
+            "Java4Shell_BODY",
+            "Ruby2Shell_METHODOVERRIDE_HEADER",
+            "Ruby2Shell_MethodOverride_BODY",
+            "Ruby2Shell_MULTIPARTMETHOD"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Authorization_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Body",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_QueryArguments",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MethodOverride_Body",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MethodOverride_Header",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MultipartMethod"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.4": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.5": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.6": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.7": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.8": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.9": {
+          "rule_names": [
+            "Log4JRCE_HEADER",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_URI",
+            "Log4JRCE_BODY",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4jRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_1.26",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:BadAuthToken_Cookie_Authorization",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.12": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY_RC_COUNT",
+            "JavaDeserializationRCE_URI_RC_COUNT",
+            "JavaDeserializationRCE_HEADER_RC_COUNT",
+            "JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URI_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.13": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY_RC_COUNT",
+            "JavaDeserializationRCE_URI_RC_COUNT",
+            "JavaDeserializationRCE_HEADER_RC_COUNT",
+            "JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URI_RC_COUNT",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.14": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_BODY",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_HEADER",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QUERYSTRING",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPATH",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.15": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.16": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.17": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.18": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.19": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.2": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "BadAuthToken_COOKIE_AUTHORIZATION"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:BadAuthToken_Cookie_Authorization",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.20": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.21": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.22": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.24": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.25": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.26": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.27": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.28": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2",
+            "Java4Shell_HEADER",
+            "Java4Shell_QUERYARGUMENTS",
+            "Java4Shell_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Body",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_QueryArguments",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.29": {
+          "rule_names": [
+            "JavaDeserializationRCE_BODY",
+            "JavaDeserializationRCE_URIPATH",
+            "JavaDeserializationRCE_QUERYSTRING",
+            "JavaDeserializationRCE_HEADER",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_BODY",
+            "Log4JRCE_URIPATH",
+            "Log4JRCE_HEADER",
+            "ReactJSRCE_BODY",
+            "ApacheMod_HTTP2",
+            "Java4Shell_AUTHORIZATION_HEADER",
+            "Java4Shell_QUERYARGUMENTS",
+            "Java4Shell_BODY",
+            "Ruby2Shell_METHODOVERRIDE_HEADER",
+            "Ruby2Shell_MethodOverride_BODY",
+            "Ruby2Shell_MULTIPARTMETHOD"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ApacheMod_HTTP2",
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_Localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Authorization_Header",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_Body",
+            "awswaf:managed:aws:known-bad-inputs:Java4Shell_QueryArguments",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:JavaDeserializationRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method",
+            "awswaf:managed:aws:known-bad-inputs:ReactJSRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MethodOverride_Body",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MethodOverride_Header",
+            "awswaf:managed:aws:known-bad-inputs:Ruby2Shell_MultipartMethod"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.4": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.5": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.6": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.7": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.8": {
+          "rule_names": [
+            "Log4JRCE",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        },
+        "Version_1.9": {
+          "rule_names": [
+            "Log4JRCE_HEADER",
+            "Log4JRCE_QUERYSTRING",
+            "Log4JRCE_URI",
+            "Log4JRCE_BODY",
+            "Host_localhost_HEADER",
+            "PROPFIND_METHOD",
+            "ExploitablePaths_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:known-bad-inputs:ExploitablePaths_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Host_localhost_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_Header",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_QueryString",
+            "awswaf:managed:aws:known-bad-inputs:Log4JRCE_URIPath",
+            "awswaf:managed:aws:known-bad-inputs:Log4jRCE_Body",
+            "awswaf:managed:aws:known-bad-inputs:Propfind_Method"
+          ],
+          "label_namespace": "awswaf:managed:aws:known-bad-inputs:"
+        }
+      }
+    }
+  }
+}

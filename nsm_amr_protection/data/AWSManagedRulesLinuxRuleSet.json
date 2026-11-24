@@ -1,0 +1,241 @@
+{
+  "name": "AWSManagedRulesLinuxRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_2.6",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYARGUMENTS",
+            "LFI_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYARGUMENTS",
+            "LFI_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Body",
+            "awswaf:managed:aws:linux-os:LFI_QueryArguments",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_COOKIE"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Cookie",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_2.6",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYARGUMENTS",
+            "LFI_BODY"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYARGUMENTS",
+            "LFI_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Body",
+            "awswaf:managed:aws:linux-os:LFI_QueryArguments",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_COOKIE"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Cookie",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.1": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.2": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        },
+        "Version_2.6": {
+          "rule_names": [
+            "LFI_URIPATH",
+            "LFI_QUERYSTRING",
+            "LFI_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:linux-os:LFI_Header",
+            "awswaf:managed:aws:linux-os:LFI_QueryString",
+            "awswaf:managed:aws:linux-os:LFI_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:linux-os:"
+        }
+      }
+    }
+  }
+}

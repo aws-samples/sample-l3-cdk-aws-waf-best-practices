@@ -1,0 +1,73 @@
+{
+  "name": "AWSManagedRulesAISecurityRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_1.0",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "Recognized_LLM",
+            "Recognized_MCP",
+            "Recognized_A2A",
+            "Not_Recognized",
+            "Compliance_BaselineMCP",
+            "Compliance_BaselineA2A",
+            "Compliance_StrictMCP",
+            "Compliance_StrictA2A",
+            "Request_GuardrailsPromptAttackHighSeverity",
+            "Request_GuardrailsPromptAttackMediumSeverity",
+            "Request_GuardrailsPromptAttackLowSeverity",
+            "Response_GuardrailsPromptAttackHighSeverity",
+            "Response_GuardrailsPromptAttackMediumSeverity",
+            "Response_GuardrailsPromptAttackLowSeverity",
+            "Request_GuardrailsContentFilterHighSeverity",
+            "Request_GuardrailsContentFilterMediumSeverity",
+            "Request_GuardrailsContentFilterLowSeverity",
+            "Response_GuardrailsSensitiveInformationHighConfidence",
+            "Response_GuardrailsSensitiveInformationMediumConfidence",
+            "Response_GuardrailsSensitiveInformationLowConfidence",
+            "Response_GuardrailsSensitiveInformationTruncated",
+            "Guardrails_NotAssessed",
+            "Guardrails_CallFailed"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_1.0",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "Recognized_LLM",
+            "Recognized_MCP",
+            "Recognized_A2A",
+            "Not_Recognized",
+            "Compliance_BaselineMCP",
+            "Compliance_BaselineA2A",
+            "Compliance_StrictMCP",
+            "Compliance_StrictA2A",
+            "Request_GuardrailsPromptAttackHighSeverity",
+            "Request_GuardrailsPromptAttackMediumSeverity",
+            "Request_GuardrailsPromptAttackLowSeverity",
+            "Response_GuardrailsPromptAttackHighSeverity",
+            "Response_GuardrailsPromptAttackMediumSeverity",
+            "Response_GuardrailsPromptAttackLowSeverity",
+            "Request_GuardrailsContentFilterHighSeverity",
+            "Request_GuardrailsContentFilterMediumSeverity",
+            "Request_GuardrailsContentFilterLowSeverity",
+            "Response_GuardrailsSensitiveInformationHighConfidence",
+            "Response_GuardrailsSensitiveInformationMediumConfidence",
+            "Response_GuardrailsSensitiveInformationLowConfidence",
+            "Response_GuardrailsSensitiveInformationTruncated",
+            "Guardrails_NotAssessed",
+            "Guardrails_CallFailed"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        }
+      }
+    }
+  }
+}

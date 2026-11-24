@@ -1,0 +1,37 @@
+{
+  "name": "AWSManagedRulesAnonymousIpList",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": null,
+      "versions": {
+        "_unversioned": {
+          "rule_names": [
+            "AnonymousIPList",
+            "HostingProviderIPList"
+          ],
+          "labels": [
+            "awswaf:managed:aws:anonymous-ip-list:AnonymousIPList",
+            "awswaf:managed:aws:anonymous-ip-list:HostingProviderIPList"
+          ],
+          "label_namespace": "awswaf:managed:aws:anonymous-ip-list:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": null,
+      "versions": {
+        "_unversioned": {
+          "rule_names": [
+            "AnonymousIPList",
+            "HostingProviderIPList"
+          ],
+          "labels": [
+            "awswaf:managed:aws:anonymous-ip-list:AnonymousIPList",
+            "awswaf:managed:aws:anonymous-ip-list:HostingProviderIPList"
+          ],
+          "label_namespace": "awswaf:managed:aws:anonymous-ip-list:"
+        }
+      }
+    }
+  }
+}

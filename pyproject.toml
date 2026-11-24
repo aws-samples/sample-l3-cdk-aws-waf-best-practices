@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nsm-amr-protection"
+version = "1.0.0"
+description = "AWS CDK L3 construct that enforces AWS WAF managed rule groups through AWS Network Security Manager"
+readme = "README.md"
+license = "MIT-0"
+requires-python = ">=3.9"
+dependencies = [
+    "aws-cdk-lib>=2.273.0,<3.0.0",
+    "constructs>=10.5.0,<11.0.0",
+]
+
+[project.optional-dependencies]
+# Only for the data-refresh script (python -m nsm_amr_protection.fetch_amr_data).
+fetch = ["boto3>=1.34.0"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Source = "https://github.com/aws-samples/sample-nsm-amr-protection"
+
+[tool.setuptools.packages.find]
+include = ["nsm_amr_protection*"]
+
+[tool.setuptools.package-data]
+nsm_amr_protection = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,313 @@
+{
+  "name": "AWSManagedRulesSQLiRuleSet",
+  "scopes": {
+    "CLOUDFRONT": {
+      "default_version": "Version_2.5",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "SQLi_QUERYSTRING_COUNT",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_1.2": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        }
+      }
+    },
+    "REGIONAL": {
+      "default_version": "Version_2.5",
+      "versions": {
+        "Version_1.0": {
+          "rule_names": [
+            "SQLi_QUERYSTRING_COUNT",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [],
+          "label_namespace": ""
+        },
+        "Version_1.1": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_1.2": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_1.3": {
+          "rule_names": [
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.0": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.3": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.4": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        },
+        "Version_2.5": {
+          "rule_names": [
+            "SQLi_QUERYARGUMENTS",
+            "SQLi_BODY",
+            "SQLi_COOKIE",
+            "SQLi_URIPATH",
+            "SQLiExtendedPatterns_QUERYARGUMENTS",
+            "SQLiExtendedPatterns_BODY",
+            "SQLiExtendedPatterns_URIPATH",
+            "SQLiExtendedPatterns_HEADER"
+          ],
+          "labels": [
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Body",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_Header",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLiExtendedPatterns_UriPath",
+            "awswaf:managed:aws:sql-database:SQLi_Body",
+            "awswaf:managed:aws:sql-database:SQLi_Cookie",
+            "awswaf:managed:aws:sql-database:SQLi_QueryArguments",
+            "awswaf:managed:aws:sql-database:SQLi_URIPath"
+          ],
+          "label_namespace": "awswaf:managed:aws:sql-database:"
+        }
+      }
+    }
+  }
+}
